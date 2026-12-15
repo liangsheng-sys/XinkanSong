@@ -8,7 +8,7 @@
 - 可变字体，字重 250–900 连续可调；另附 7 个固定字重，方便 Word、旧版 Photoshop 这类软件使用
 - SIL Open Font License 1.1：可以免费商用，也可以修改和再分发
 
-<!-- 样机图 1（照片质感，待补）：docs/images/mockup_1.jpg -->
+![新刊丽宋用在杂志封面上](docs/images/mockup_1.jpg)
 
 ## 三款字体
 
@@ -30,7 +30,9 @@
 
 ![字标与品牌](docs/images/05_brand.png)
 
-<!-- 样机图 2（照片质感，待补）：docs/images/mockup_2.jpg -->
+![新刊修宋用在展览和电影海报上](docs/images/mockup_2.jpg)
+
+![新刊标宋用在公交站灯箱上](docs/images/mockup_3.jpg)
 
 ## 不只是把横画变细
 
@@ -89,7 +91,7 @@
 ## 致谢
 
 - [思源宋体](https://github.com/adobe-fonts/source-han-serif)：Adobe 出品，西塚涼子主导设计。没有这套开源字体，就没有新刊宋。
-- 宣传图中的说明文字使用了 Noto Sans SC，正文示例使用了思源宋体。
+- 宣传图中的说明文字使用了 Noto Sans SC，正文示例使用了思源宋体；样机照片由 AI 生成，画面中的文字为新刊宋实排。
 
 ## 反馈与支持
 
@@ -97,4 +99,4 @@
 
 作者：liangsheng-sys（Discord：mangosagocreamwithpomelo）
 
-<!-- 二维码补上后启用：![如果新刊宋帮到了你](docs/images/13_support.png) -->
+![如果新刊宋帮到了你](docs/images/13_support.png)
