@@ -32,6 +32,8 @@
 
 ![新刊修宋用在展览和电影海报上](docs/images/mockup_2.jpg)
 
+![新刊标宋用在公交站灯箱上](docs/images/mockup_3.jpg)
+
 
 ## 不只是把横画变细
 
